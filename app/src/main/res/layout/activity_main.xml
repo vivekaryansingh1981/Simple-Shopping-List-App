@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+   <com.google.android.material.appbar.MaterialToolbar
+       android:id="@+id/topAppBar"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:backgroundTint="#FFFFFF"
+       android:elevation="4dp"
+       app:title="Shopping List"
+       app:titleTextColor="#000000"/>
+
+   <androidx.recyclerview.widget.RecyclerView
+       android:id="@+id/recyclerView"
+       android:layout_width="match_parent"
+       android:layout_height="match_parent"
+       android:padding="16dp"
+       android:layout_marginTop="?attr/actionBarSize"
+       android:clipToPadding="false"/>
+
+   <com.google.android.material.floatingactionbutton.FloatingActionButton
+       android:id="@+id/fabAdd"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:contentDescription="Add item"
+       android:src="@android:drawable/ic_input_add"
+       app:tint="@android:color/white"
+       app:backgroundTint="#FF6F00"
+       app:layout_anchor="@id/recyclerView"
+       app:layout_anchorGravity="bottom|end"
+       android:layout_margin="16dp"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
